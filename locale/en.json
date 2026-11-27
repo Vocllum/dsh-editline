@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Edit sent messages",
+    "description": "Edit a message you already sent, in place, the way ChatGPT does. The bubble becomes a text box; send it and the same session regenerates from that message."
+  }
+}

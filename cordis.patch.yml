@@ -1,0 +1,3 @@
+- insert:
+    - id: editline
+      name: 'dsh-editline'
