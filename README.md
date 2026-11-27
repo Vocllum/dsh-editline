@@ -19,11 +19,19 @@ That is all it does. There is no fork, no archive session, no version list, no r
 
 Requires DSH `>=0.2.2-rc.3 <0.3.0` and Node 22.19 or newer. The package ships the built `client.js`, so nothing needs to be built at install time.
 
+In DSH, open **Plugins**, choose **Add plugin**, and enter:
+
+```
+github:Vocllum/dsh-editline
+```
+
+Or from a terminal:
+
 ```sh
 dsh plugin --profile web add "github:Vocllum/dsh-editline"
 ```
 
-For DSH Desktop use `--profile desktop`: launch it once, quit it fully, run the command, then start it again. Refresh the page after installing; if the pencil does not appear, restart DSH. Do not run it together with another plugin that replaces the user message bubble.
+For DSH Desktop use `--profile desktop`: launch it once, quit it fully, run the command, then start it again. If your terminal has no `dsh`, install it from the app menu: **Manage dsh Command…**. Refresh the page after installing; if the pencil does not appear, restart DSH. Do not run it together with another plugin that replaces the user message bubble.
 
 It also works in a WebUI opened over plain `http://`, such as a remote DSH shown through [dsh-portal](https://github.com/Vocllum/dsh-portal). Browsers only offer `crypto.randomUUID` and the clipboard API on secure pages (HTTPS or localhost), so the plugin falls back to `crypto.getRandomValues` for request ids and to a hidden text box for copying.
 

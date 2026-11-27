@@ -19,11 +19,19 @@
 
 需要 DSH `>=0.2.2-rc.3 <0.3.0` 和 Node 22.19 以上。包里自带构建好的 `client.js`，安装时不需要再构建。
 
+在 DSH 里打开**插件**，点**添加插件**，输入：
+
+```
+github:Vocllum/dsh-editline
+```
+
+或者在终端里：
+
 ```sh
 dsh plugin --profile web add "github:Vocllum/dsh-editline"
 ```
 
-DSH 桌面端用 `--profile desktop`：先启动一次，完全退出，运行命令，再重新打开。装好后刷新页面；如果铅笔没有出现，再重启 DSH。不要和另一个替换用户消息气泡的插件同时启用。
+DSH 桌面端用 `--profile desktop`：先启动一次，完全退出，运行命令，再重新打开。终端里没有 `dsh` 的话，在应用菜单里选**管理 dsh 命令…**安装。装好后刷新页面；如果铅笔没有出现，再重启 DSH。不要和另一个替换用户消息气泡的插件同时启用。
 
 在以普通 `http://` 打开的 WebUI 里也能用，比如通过 [dsh-portal](https://github.com/Vocllum/dsh-portal) 显示的远程 DSH。浏览器只在安全页面（HTTPS 或 localhost）提供 `crypto.randomUUID` 和剪贴板接口，所以插件改用 `crypto.getRandomValues` 生成请求标识，并用隐藏的文本框完成复制。
 
